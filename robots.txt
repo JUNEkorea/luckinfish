@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://junekorea.github.io/luckinfish/sitemap.xml
+Sitemap: https://luckinfish.kr/sitemap.xml
